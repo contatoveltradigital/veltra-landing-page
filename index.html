@@ -3,13 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Veltra Digital — Sites de Alta Performance que Vendem</title>
-<!-- Favicon / Ícone da Aba -->
+<title>Veltra Digital</title>
 <link rel="icon" type="image/png" href="logocut.png" />
 <link rel="apple-touch-icon" href="logocut.png" />
-<meta name="description" content="A Veltra Digital cria sites institucionais, landing pages e lojas virtuais ultrarrápidas, focadas em conversão e resultado real para o seu negócio." />
+<meta name="description" content="A Veltra Digital cria landing pages e sites ultrarrápidos, focados em conversão no WhatsApp e resultado real para o seu negócio." />
 
-<!-- Tailwind CSS via CDN -->
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
   tailwind.config = {
@@ -50,115 +48,24 @@
   }
 </script>
 
-<!-- Google Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<!-- Lucide Icons -->
+<link rel="stylesheet" href="style.css" />
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-
-<style>
-  html, body { background-color: #0A192F; }
-  body { font-family: 'Inter', sans-serif; }
-  h1, h2, h3, .font-display { font-family: 'Space Grotesk', sans-serif; }
-
-  ::selection { background: #D4AF37; color: #0A192F; }
-
-  /* Grid backdrop signature texture */
-  .veltra-grid {
-    background-image:
-      linear-gradient(to right, rgba(148,163,184,0.06) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(148,163,184,0.06) 1px, transparent 1px);
-    background-size: 56px 56px;
-  }
-
-  .glass {
-    background: rgba(28, 37, 65, 0.55);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-  }
-
-  .text-gradient-gold {
-    background: linear-gradient(90deg, #F4C430 0%, #D4AF37 60%, #b8912a 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-
-  .card-hover {
-    transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease, background-color .35s ease;
-  }
-  .card-hover:hover {
-    transform: translateY(-6px);
-    border-color: rgba(212,175,55,0.4);
-    box-shadow: 0 20px 40px -20px rgba(0,0,0,0.6);
-  }
-
-  .accordion-content {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height .4s ease, padding .4s ease;
-  }
-  .accordion-item.open .accordion-content {
-    max-height: 400px;
-  }
-  .accordion-item .chevron {
-    transition: transform .3s ease;
-  }
-  .accordion-item.open .chevron {
-    transform: rotate(180deg);
-  }
-
-  .nav-link {
-    position: relative;
-  }
-  .nav-link::after {
-    content: '';
-    position: absolute;
-    left: 0; bottom: -4px;
-    width: 0%;
-    height: 1px;
-    background: #D4AF37;
-    transition: width .3s ease;
-  }
-  .nav-link:hover::after { width: 100%; }
-
-  #mobile-menu { transition: max-height .35s ease, opacity .3s ease; }
-
-  @keyframes pulse-soft {
-    0%, 100% { opacity: 1; }
-    50% { opacity: .5; }
-  }
-  .pulse-dot { animation: pulse-soft 2s ease-in-out infinite; }
-
-  .marquee-track {
-    animation: marquee 28s linear infinite;
-  }
-  @keyframes marquee {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
-  }
-</style>
 </head>
 
 <body class="bg-navy text-white font-body antialiased selection:bg-gold selection:text-navy">
 
-<!-- ============ NAVBAR ============ -->
 <header class="fixed top-0 inset-x-0 z-50 border-b border-white/5 glass">
   <nav class="max-w-7xl mx-auto px-5 sm:px-8 h-[72px] flex items-center justify-between">
-    <!-- Logo -->
     <a href="#top" class="flex items-center gap-2.5 group">
-<img src="logocut.png" alt="Veltra Digital" class="w-9 h-9 object-contain" />
+      <img src="logocut.png" alt="Veltra Digital" class="w-9 h-9 object-contain logo-img" />
       <span class="font-display font-semibold text-lg tracking-tight">Veltra <span class="text-gold-bright">Digital</span></span>
     </a>
 
-    <!-- Desktop Links -->
     <div class="hidden lg:flex items-center gap-9 text-sm text-ink-body font-medium">
+      <a href="#portfolio" class="nav-link hover:text-white transition-colors">Portfólio</a>
       <a href="#servicos" class="nav-link hover:text-white transition-colors">Serviços</a>
       <a href="#diferenciais" class="nav-link hover:text-white transition-colors">Diferenciais</a>
       <a href="#processo" class="nav-link hover:text-white transition-colors">Processo</a>
@@ -166,12 +73,11 @@
     </div>
 
     <div class="flex items-center gap-3">
-      <a href="https://wa.me/5511940885292" target="_blank" rel="noopener"
+      <a href="https://wa.me/5511940885292?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Veltra%20Digital%20e%20queria%20um%20diagn%C3%B3stico%20para%20o%20meu%20site." target="_blank" rel="noopener"
          class="hidden sm:inline-flex items-center gap-2 bg-conv hover:bg-conv-dark text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-conv transition-all hover:-translate-y-0.5">
         <i data-lucide="message-circle" class="w-4 h-4"></i>
         Falar no WhatsApp
       </a>
-      <!-- Mobile toggle -->
       <button id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-lg border border-white/10 text-white">
         <i data-lucide="menu" class="w-5 h-5" id="menu-icon-open"></i>
         <i data-lucide="x" class="w-5 h-5 hidden" id="menu-icon-close"></i>
@@ -179,14 +85,14 @@
     </div>
   </nav>
 
-  <!-- Mobile Menu -->
   <div id="mobile-menu" class="lg:hidden max-h-0 opacity-0 overflow-hidden border-t border-white/5">
     <div class="px-5 py-5 flex flex-col gap-4 text-sm font-medium text-ink-body bg-navy-deep">
+      <a href="#portfolio" class="mobile-link hover:text-white transition-colors">Portfólio</a>
       <a href="#servicos" class="mobile-link hover:text-white transition-colors">Serviços</a>
       <a href="#diferenciais" class="mobile-link hover:text-white transition-colors">Diferenciais</a>
       <a href="#processo" class="mobile-link hover:text-white transition-colors">Processo</a>
       <a href="#faq" class="mobile-link hover:text-white transition-colors">FAQ</a>
-      <a href="https://wa.me/5511940885292" target="_blank" rel="noopener"
+      <a href="https://wa.me/5511940885292?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Veltra%20Digital%20e%20queria%20um%20diagn%C3%B3stico%20para%20o%20meu%20site." target="_blank" rel="noopener"
          class="mt-1 inline-flex items-center justify-center gap-2 bg-conv text-white font-semibold px-5 py-3 rounded-lg">
         <i data-lucide="message-circle" class="w-4 h-4"></i>
         Falar no WhatsApp
@@ -197,17 +103,14 @@
 
 <main id="top">
 
-<!-- ============ HERO ============ -->
 <section class="relative pt-40 pb-24 sm:pt-48 sm:pb-32 px-5 sm:px-8 overflow-hidden">
-  <!-- Backdrop -->
   <div class="absolute inset-0 veltra-grid"></div>
   <div class="absolute inset-0 bg-grid-fade"></div>
   <div class="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-gold/10 rounded-full blur-[140px] pointer-events-none"></div>
 
   <div class="relative max-w-5xl mx-auto text-center">
-    <!-- Badge -->
     <div class="inline-flex items-center gap-2 bg-navy-soft border border-gold/25 rounded-full px-4 py-1.5 text-xs sm:text-sm font-medium text-gold-bright mb-8">
-      <span class="text-base">🚀</span>
+      <i data-lucide="sparkles" class="w-4 h-4"></i>
       Engenharia Web &amp; Alta Performance
     </div>
 
@@ -217,23 +120,22 @@
     </h1>
 
     <p class="max-w-2xl mx-auto text-base sm:text-lg text-ink-body leading-relaxed mb-10">
-      A Veltra Digital constrói sites institucionais, landing pages e lojas virtuais com engenharia de performance, design exclusivo e foco total em conversão — sem enrolação e sem mensalidade escondida.
+      A Veltra Digital constrói landing pages, sites institucionais e lojas virtuais com design exclusivo, foco em conversão para WhatsApp e zero mensalidade obrigatória.
     </p>
 
     <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
-      <a href="https://wa.me/5511940885292" target="_blank" rel="noopener"
+      <a href="https://wa.me/5511940885292?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Veltra%20Digital%20e%20queria%20um%20diagn%C3%B3stico%20para%20o%20meu%20site." target="_blank" rel="noopener"
          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-conv hover:bg-conv-dark text-white font-semibold px-7 py-4 rounded-lg shadow-conv transition-all hover:-translate-y-0.5">
         <i data-lucide="message-circle" class="w-5 h-5"></i>
         Falar no WhatsApp agora
       </a>
-      <a href="#servicos"
+      <a href="#portfolio"
          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-transparent border border-white/15 hover:border-gold/50 text-white font-semibold px-7 py-4 rounded-lg transition-all">
-        Ver Nossas Soluções
+        Ver Demonstrações
         <i data-lucide="arrow-down-right" class="w-5 h-5"></i>
       </a>
     </div>
 
-    <!-- Quick metrics -->
     <div class="flex flex-wrap items-center justify-center gap-x-10 gap-y-4 text-sm text-ink-body">
       <div class="flex items-center gap-2">
         <i data-lucide="zap" class="w-4 h-4 text-gold"></i>
@@ -251,7 +153,106 @@
   </div>
 </section>
 
-<!-- ============ DIFERENCIAIS ============ -->
+<section id="portfolio" class="relative py-24 sm:py-28 px-5 sm:px-8 bg-navy-deep border-t border-white/5">
+  <div class="max-w-7xl mx-auto">
+    <div class="max-w-2xl mb-14">
+      <span class="text-gold text-sm font-semibold tracking-widest uppercase">Portfólio &amp; Demonstrações</span>
+      <h2 class="font-display font-semibold text-3xl sm:text-4xl mt-3 mb-4 text-white">
+        Projetos prontos para navegar
+      </h2>
+      <p class="text-ink-body text-base sm:text-lg leading-relaxed">
+        Veja na prática como estruturamos páginas rápidas, bonitas no celular e pensadas para levar o cliente direto para o atendimento.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <a href="https://exemploodontologia.netlify.app" target="_blank" rel="noopener"
+         class="card-hover group bg-navy-soft border border-navy-line rounded-2xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center">
+              <i data-lucide="stethoscope" class="w-6 h-6 text-gold"></i>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-gold-bright bg-gold/10 border border-gold/20 px-3 py-1 rounded-full">
+              Demo ao vivo
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <h3 class="font-display font-semibold text-xl mb-2 text-white group-hover:text-gold-bright transition-colors">Clínica Odontológica</h3>
+          <p class="text-ink-body text-sm leading-relaxed">Landing page institucional para consultório odontológico com foco em autoridade, apresentação de tratamentos e agendamento rápido pelo WhatsApp.</p>
+        </div>
+        <div class="mt-6 pt-5 border-t border-white/5 flex items-center justify-between text-xs text-ink-body">
+          <span>exemploodontologia.netlify.app</span>
+          <span class="text-conv font-semibold group-hover:translate-x-1 transition-transform">Abrir projeto &rarr;</span>
+        </div>
+      </a>
+
+      <a href="https://veltra-hamburgueria.netlify.app" target="_blank" rel="noopener"
+         class="card-hover group bg-navy-soft border border-navy-line rounded-2xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-conv/10 flex items-center justify-center">
+              <i data-lucide="utensils" class="w-6 h-6 text-conv"></i>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-conv bg-conv/10 border border-conv/20 px-3 py-1 rounded-full">
+              Demo ao vivo
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <h3 class="font-display font-semibold text-xl mb-2 text-white group-hover:text-conv transition-colors">Hamburgueria &amp; Delivery</h3>
+          <p class="text-ink-body text-sm leading-relaxed">Página visual de alto apelo para alimentação, ideal para exibir cardápio, combos em destaque e facilitar pedidos diretos sem depender só de aplicativos.</p>
+        </div>
+        <div class="mt-6 pt-5 border-t border-white/5 flex items-center justify-between text-xs text-ink-body">
+          <span>veltra-hamburgueria.netlify.app</span>
+          <span class="text-conv font-semibold group-hover:translate-x-1 transition-transform">Abrir projeto &rarr;</span>
+        </div>
+      </a>
+
+      <a href="https://exemplo-cabelereiro.netlify.app" target="_blank" rel="noopener"
+         class="card-hover group bg-navy-soft border border-navy-line rounded-2xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center">
+              <i data-lucide="scissors" class="w-6 h-6 text-gold"></i>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-gold-bright bg-gold/10 border border-gold/20 px-3 py-1 rounded-full">
+              Demo ao vivo
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <h3 class="font-display font-semibold text-xl mb-2 text-white group-hover:text-gold-bright transition-colors">Salão &amp; Estética</h3>
+          <p class="text-ink-body text-sm leading-relaxed">Estrutura elegante voltada para salões de beleza e estúdios, destacando serviços, localização e botão direto para reserva de horários.</p>
+        </div>
+        <div class="mt-6 pt-5 border-t border-white/5 flex items-center justify-between text-xs text-ink-body">
+          <span>exemplo-cabelereiro.netlify.app</span>
+          <span class="text-conv font-semibold group-hover:translate-x-1 transition-transform">Abrir projeto &rarr;</span>
+        </div>
+      </a>
+
+      <a href="https://veltra-floricultura.netlify.app" target="_blank" rel="noopener"
+         class="card-hover group bg-navy-soft border border-navy-line rounded-2xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <div class="w-12 h-12 rounded-xl bg-conv/10 flex items-center justify-center">
+              <i data-lucide="flower-2" class="w-6 h-6 text-conv"></i>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-medium text-conv bg-conv/10 border border-conv/20 px-3 py-1 rounded-full">
+              Demo ao vivo
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </span>
+          </div>
+          <h3 class="font-display font-semibold text-xl mb-2 text-white group-hover:text-conv transition-colors">Floricultura</h3>
+          <p class="text-ink-body text-sm leading-relaxed">Vitrine digital leve e acolhedora para arranjos e presentes, desenhada para converter visitas rápidas pelo celular em encomendas no WhatsApp.</p>
+        </div>
+        <div class="mt-6 pt-5 border-t border-white/5 flex items-center justify-between text-xs text-ink-body">
+          <span>veltra-floricultura.netlify.app</span>
+          <span class="text-conv font-semibold group-hover:translate-x-1 transition-transform">Abrir projeto &rarr;</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section id="diferenciais" class="relative py-24 sm:py-28 px-5 sm:px-8 border-t border-white/5">
   <div class="max-w-7xl mx-auto">
     <div class="max-w-2xl mb-14">
@@ -265,7 +266,6 @@
     </div>
 
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-      <!-- Card 1 -->
       <div class="card-hover bg-navy-soft border border-navy-line rounded-2xl p-7">
         <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
           <i data-lucide="gauge" class="w-6 h-6 text-gold"></i>
@@ -273,7 +273,6 @@
         <h3 class="font-display font-semibold text-lg mb-2 text-white">Carregamento Ultra-rápido</h3>
         <p class="text-ink-body text-sm leading-relaxed">Código enxuto e otimizado, entregando páginas que carregam em segundos e não perdem clientes por lentidão.</p>
       </div>
-      <!-- Card 2 -->
       <div class="card-hover bg-navy-soft border border-navy-line rounded-2xl p-7">
         <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
           <i data-lucide="palette" class="w-6 h-6 text-gold"></i>
@@ -281,7 +280,6 @@
         <h3 class="font-display font-semibold text-lg mb-2 text-white">Design Exclusivo</h3>
         <p class="text-ink-body text-sm leading-relaxed">Layout único, feito sob medida para sua marca — nada de templates genéricos reaproveitados.</p>
       </div>
-      <!-- Card 3 -->
       <div class="card-hover bg-navy-soft border border-navy-line rounded-2xl p-7">
         <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
           <i data-lucide="target" class="w-6 h-6 text-gold"></i>
@@ -289,7 +287,6 @@
         <h3 class="font-display font-semibold text-lg mb-2 text-white">Foco em Conversão</h3>
         <p class="text-ink-body text-sm leading-relaxed">Estrutura e gatilhos pensados para guiar o visitante até a ação: comprar, agendar ou chamar no WhatsApp.</p>
       </div>
-      <!-- Card 4 -->
       <div class="card-hover bg-navy-soft border border-navy-line rounded-2xl p-7">
         <div class="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center mb-6">
           <i data-lucide="search" class="w-6 h-6 text-gold"></i>
@@ -301,7 +298,6 @@
   </div>
 </section>
 
-<!-- ============ SERVIÇOS ============ -->
 <section id="servicos" class="relative py-24 sm:py-28 px-5 sm:px-8 bg-navy-deep border-t border-white/5">
   <div class="max-w-7xl mx-auto">
     <div class="max-w-2xl mb-14">
@@ -315,7 +311,6 @@
     </div>
 
     <div class="grid md:grid-cols-2 gap-5">
-      <!-- Serviço 1 -->
       <div class="group relative bg-navy-soft border border-navy-line rounded-2xl p-8 overflow-hidden transition-all hover:border-conv/40">
         <div class="absolute -right-6 -top-6 w-28 h-28 bg-conv/10 rounded-full blur-2xl group-hover:bg-conv/20 transition-all"></div>
         <div class="relative">
@@ -323,10 +318,9 @@
             <i data-lucide="rocket" class="w-6 h-6 text-conv"></i>
           </div>
           <h3 class="font-display font-semibold text-xl mb-2 text-white">Landing Pages de Alta Conversão</h3>
-          <p class="text-ink-body text-sm leading-relaxed">Páginas focadas em um único objetivo: transformar tráfego em leads e vendas, com copy e design orientados a resultado.</p>
+          <p class="text-ink-body text-sm leading-relaxed">Páginas focadas em um único objetivo: transformar tráfego em leads e vendas no WhatsApp, com copy e design orientados a resultado.</p>
         </div>
       </div>
-      <!-- Serviço 2 -->
       <div class="group relative bg-navy-soft border border-navy-line rounded-2xl p-8 overflow-hidden transition-all hover:border-gold/40">
         <div class="absolute -right-6 -top-6 w-28 h-28 bg-gold/10 rounded-full blur-2xl group-hover:bg-gold/20 transition-all"></div>
         <div class="relative">
@@ -337,7 +331,6 @@
           <p class="text-ink-body text-sm leading-relaxed">Presença digital sólida e profissional, transmitindo credibilidade e autoridade para sua empresa no Google.</p>
         </div>
       </div>
-      <!-- Serviço 3 -->
       <div class="group relative bg-navy-soft border border-navy-line rounded-2xl p-8 overflow-hidden transition-all hover:border-conv/40">
         <div class="absolute -right-6 -top-6 w-28 h-28 bg-conv/10 rounded-full blur-2xl group-hover:bg-conv/20 transition-all"></div>
         <div class="relative">
@@ -348,7 +341,6 @@
           <p class="text-ink-body text-sm leading-relaxed">E-commerce rápido, seguro e intuitivo, feito para vender 24 horas por dia sem depender de plataformas travadas.</p>
         </div>
       </div>
-      <!-- Serviço 4 -->
       <div class="group relative bg-navy-soft border border-navy-line rounded-2xl p-8 overflow-hidden transition-all hover:border-gold/40">
         <div class="absolute -right-6 -top-6 w-28 h-28 bg-gold/10 rounded-full blur-2xl group-hover:bg-gold/20 transition-all"></div>
         <div class="relative">
@@ -363,7 +355,6 @@
   </div>
 </section>
 
-<!-- ============ COMO FUNCIONA ============ -->
 <section id="processo" class="relative py-24 sm:py-28 px-5 sm:px-8 border-t border-white/5">
   <div class="max-w-7xl mx-auto">
     <div class="max-w-2xl mb-16">
@@ -377,10 +368,8 @@
     </div>
 
     <div class="relative grid md:grid-cols-3 gap-8 md:gap-6">
-      <!-- Linha conectora (desktop) -->
       <div class="hidden md:block absolute top-8 left-[16.6%] right-[16.6%] h-px bg-gradient-to-r from-gold/50 via-gold/20 to-gold/50"></div>
 
-      <!-- Passo 1 -->
       <div class="relative flex flex-col items-start">
         <div class="w-16 h-16 rounded-full bg-navy-soft border border-gold/40 flex items-center justify-center font-display font-semibold text-2xl text-gold mb-6 relative z-10">
           01
@@ -388,7 +377,6 @@
         <h3 class="font-display font-semibold text-lg mb-2 text-white">Diagnóstico Inicial</h3>
         <p class="text-ink-body text-sm leading-relaxed">Entendemos seu negócio, seu público e seus objetivos para desenhar a estratégia certa.</p>
       </div>
-      <!-- Passo 2 -->
       <div class="relative flex flex-col items-start">
         <div class="w-16 h-16 rounded-full bg-navy-soft border border-gold/40 flex items-center justify-center font-display font-semibold text-2xl text-gold mb-6 relative z-10">
           02
@@ -396,7 +384,6 @@
         <h3 class="font-display font-semibold text-lg mb-2 text-white">Desenvolvimento &amp; Design</h3>
         <p class="text-ink-body text-sm leading-relaxed">Criamos o design exclusivo e desenvolvemos o site com foco em performance e conversão.</p>
       </div>
-      <!-- Passo 3 -->
       <div class="relative flex flex-col items-start">
         <div class="w-16 h-16 rounded-full bg-navy-soft border border-gold/40 flex items-center justify-center font-display font-semibold text-2xl text-gold mb-6 relative z-10">
           03
@@ -408,7 +395,6 @@
   </div>
 </section>
 
-<!-- ============ FAQ ============ -->
 <section id="faq" class="relative py-24 sm:py-28 px-5 sm:px-8 bg-navy-deep border-t border-white/5">
   <div class="max-w-3xl mx-auto">
     <div class="mb-14 text-center">
@@ -419,7 +405,6 @@
     </div>
 
     <div class="flex flex-col gap-3" id="accordion">
-      <!-- Item 1 -->
       <div class="accordion-item bg-navy-soft border border-navy-line rounded-xl px-6">
         <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
           <span class="font-display font-medium text-white text-base sm:text-lg">Qual o prazo médio de entrega?</span>
@@ -429,17 +414,15 @@
           <p class="text-ink-body text-sm sm:text-base leading-relaxed pb-5">O prazo varia conforme a complexidade do projeto, mas landing pages costumam ficar prontas em poucos dias e sites institucionais completos em cerca de 1 a 2 semanas.</p>
         </div>
       </div>
-      <!-- Item 2 -->
       <div class="accordion-item bg-navy-soft border border-navy-line rounded-xl px-6">
         <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
           <span class="font-display font-medium text-white text-base sm:text-lg">Preciso ter domínio e hospedagem próprios?</span>
           <i data-lucide="chevron-down" class="chevron w-5 h-5 text-gold flex-shrink-0"></i>
         </button>
         <div class="accordion-content">
-          <p class="text-ink-body text-sm sm:text-base leading-relaxed pb-5">Se você já tiver domínio e hospedagem, nós configuramos tudo para você. Caso não tenha, ajudamos na escolha e configuração do zero, sem complicação.</p>
+          <p class="text-ink-body text-sm sm:text-base leading-relaxed pb-5">Se você já tiver domínio e hospedagem, nós configuramos tudo para você. Caso não tenha, ajudamos no registro do seu domínio .com.br no seu nome e na configuração da hospedagem.</p>
         </div>
       </div>
-      <!-- Item 3 -->
       <div class="accordion-item bg-navy-soft border border-navy-line rounded-xl px-6">
         <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
           <span class="font-display font-medium text-white text-base sm:text-lg">Existe suporte após a entrega do site?</span>
@@ -449,21 +432,19 @@
           <p class="text-ink-body text-sm sm:text-base leading-relaxed pb-5">Sim. Após o lançamento, oferecemos um período de suporte para ajustes e ficamos disponíveis para futuras evoluções do seu site sempre que precisar.</p>
         </div>
       </div>
-      <!-- Item 4 -->
       <div class="accordion-item bg-navy-soft border border-navy-line rounded-xl px-6">
         <button class="accordion-trigger w-full flex items-center justify-between gap-4 py-5 text-left">
           <span class="font-display font-medium text-white text-base sm:text-lg">Como funciona o pagamento? Tem mensalidade?</span>
           <i data-lucide="chevron-down" class="chevron w-5 h-5 text-gold flex-shrink-0"></i>
         </button>
         <div class="accordion-content">
-          <p class="text-ink-body text-sm sm:text-base leading-relaxed pb-5">Não trabalhamos com mensalidades obrigatórias. O pagamento é feito pelo desenvolvimento do projeto, geralmente dividido em etapas, e você fica dono do seu site.</p>
+          <p class="text-ink-body text-sm sm:text-base leading-relaxed pb-5">Não trabalhamos com mensalidades obrigatórias. O pagamento é feito em duas etapas (50% de entrada e 50% na entrega via Pix), e o site é 100% seu.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ CTA FINAL ============ -->
 <section class="relative py-20 sm:py-24 px-5 sm:px-8 border-t border-white/5 overflow-hidden">
   <div class="absolute inset-0 veltra-grid opacity-60"></div>
   <div class="relative max-w-4xl mx-auto text-center bg-navy-soft border border-gold/25 rounded-3xl px-6 sm:px-14 py-14 sm:py-16 shadow-gold">
@@ -477,7 +458,7 @@
     <p class="text-ink-body text-base sm:text-lg max-w-xl mx-auto mb-9 leading-relaxed">
       Fale agora com a Veltra Digital e receba um diagnóstico gratuito sobre como o seu site pode vender mais.
     </p>
-    <a href="https://wa.me/5511940885292" target="_blank" rel="noopener"
+    <a href="https://wa.me/5511940885292?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Veltra%20Digital%20e%20queria%20um%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noopener"
        class="inline-flex items-center justify-center gap-2 bg-conv hover:bg-conv-dark text-white font-semibold px-8 py-4 rounded-lg shadow-conv transition-all hover:-translate-y-0.5">
       <i data-lucide="message-circle" class="w-5 h-5"></i>
       Quero falar com a Veltra
@@ -487,14 +468,12 @@
 
 </main>
 
-<!-- ============ FOOTER ============ -->
 <footer class="relative border-t border-white/5 px-5 sm:px-8 pt-16 pb-8 bg-navy-deep">
   <div class="max-w-7xl mx-auto">
     <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
-      <!-- Sobre -->
       <div class="lg:col-span-2">
         <a href="#top" class="flex items-center gap-2.5 mb-4 w-fit">
-          <img src="logocut.png" alt="Veltra Digital" class="w-9 h-9 object-contain" />
+          <img src="logocut.png" alt="Veltra Digital" class="w-9 h-9 object-contain logo-img" />
           <span class="font-display font-semibold text-lg tracking-tight">Veltra <span class="text-gold-bright">Digital</span></span>
         </a>
         <p class="text-ink-body text-sm leading-relaxed max-w-sm">
@@ -502,10 +481,10 @@
         </p>
       </div>
 
-      <!-- Links rápidos -->
       <div>
         <h4 class="font-display font-semibold text-white text-sm mb-4 tracking-wide uppercase">Links Rápidos</h4>
         <ul class="flex flex-col gap-3 text-sm text-ink-body">
+          <li><a href="#portfolio" class="hover:text-gold transition-colors">Portfólio</a></li>
           <li><a href="#servicos" class="hover:text-gold transition-colors">Serviços</a></li>
           <li><a href="#diferenciais" class="hover:text-gold transition-colors">Diferenciais</a></li>
           <li><a href="#processo" class="hover:text-gold transition-colors">Processo</a></li>
@@ -513,7 +492,6 @@
         </ul>
       </div>
 
-      <!-- Contato -->
       <div>
         <h4 class="font-display font-semibold text-white text-sm mb-4 tracking-wide uppercase">Contato</h4>
         <ul class="flex flex-col gap-3 text-sm text-ink-body">
@@ -523,7 +501,7 @@
           </li>
           <li class="flex items-center gap-2">
             <i data-lucide="message-circle" class="w-4 h-4 text-gold flex-shrink-0"></i>
-            <a href="https://wa.me/5511940885292" target="_blank" rel="noopener" class="hover:text-gold transition-colors">Falar no WhatsApp</a>
+            <a href="https://wa.me/5511940885292?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Veltra%20Digital." target="_blank" rel="noopener" class="hover:text-gold transition-colors">Falar no WhatsApp</a>
           </li>
         </ul>
       </div>
@@ -536,73 +514,6 @@
   </div>
 </footer>
 
-<script>
-  // Inicializa ícones Lucide
-  lucide.createIcons();
-
-  // ---------- Menu Mobile ----------
-  const menuBtn = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const iconOpen = document.getElementById('menu-icon-open');
-  const iconClose = document.getElementById('menu-icon-close');
-  let menuIsOpen = false;
-
-  function toggleMenu() {
-    menuIsOpen = !menuIsOpen;
-    menuBtn.setAttribute('aria-expanded', String(menuIsOpen));
-    if (menuIsOpen) {
-      mobileMenu.style.maxHeight = mobileMenu.scrollHeight + 'px';
-      mobileMenu.style.opacity = '1';
-      iconOpen.classList.add('hidden');
-      iconClose.classList.remove('hidden');
-    } else {
-      mobileMenu.style.maxHeight = '0px';
-      mobileMenu.style.opacity = '0';
-      iconOpen.classList.remove('hidden');
-      iconClose.classList.add('hidden');
-    }
-  }
-
-  menuBtn.addEventListener('click', toggleMenu);
-
-  document.querySelectorAll('.mobile-link').forEach(link => {
-    link.addEventListener('click', () => {
-      if (menuIsOpen) toggleMenu();
-    });
-  });
-
-  // ---------- Acordeão FAQ ----------
-  document.querySelectorAll('.accordion-item').forEach(item => {
-    const trigger = item.querySelector('.accordion-trigger');
-    const content = item.querySelector('.accordion-content');
-
-    trigger.addEventListener('click', () => {
-      const isOpen = item.classList.contains('open');
-
-      // Fecha todos os outros itens
-      document.querySelectorAll('.accordion-item').forEach(other => {
-        other.classList.remove('open');
-        other.querySelector('.accordion-content').style.maxHeight = null;
-      });
-
-      // Alterna o item clicado
-      if (!isOpen) {
-        item.classList.add('open');
-        content.style.maxHeight = content.scrollHeight + 'px';
-      }
-    });
-  });
-
-  // ---------- Header com sombra ao rolar ----------
-  const header = document.querySelector('header');
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 12) {
-      header.classList.add('shadow-lg', 'shadow-black/20');
-    } else {
-      header.classList.remove('shadow-lg', 'shadow-black/20');
-    }
-  });
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
